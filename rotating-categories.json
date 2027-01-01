@@ -11,12 +11,49 @@
       "activationOpens": "2026-12-15",
       "activationDeadline": "2027-03-14",
       "bonuses": [
-        { "label": "Grocery Stores (excluding Walmart and Target)", "category": "Groceries" },
-        { "label": "Top Streaming Services", "category": "Streaming" }
+        {
+          "label": "Grocery Stores (excluding Walmart and Target)",
+          "category": "Groceries"
+        },
+        {
+          "label": "Top Streaming Services",
+          "category": "Streaming"
+        }
       ],
       "sources": [
         "https://creditcards.chase.com/cash-back-credit-cards/freedom/flex",
         "https://www.nerdwallet.com/credit-cards/news/chase-freedom-flex-removes-foreign-transaction-fee-cell-phone-insurance"
+      ]
+    },
+    {
+      "card": "Chase Freedom Flex",
+      "year": 2027,
+      "quarter": 2,
+      "bonusPercent": 5,
+      "spendCap": 1500,
+      "activationOpens": "2027-03-15",
+      "activationDeadline": "2027-06-14",
+      "bonuses": [
+        {
+          "label": "Gas Stations",
+          "category": "Gas"
+        },
+        {
+          "label": "EV Charging",
+          "category": "Other"
+        },
+        {
+          "label": "Public Transit",
+          "category": "Transit"
+        },
+        {
+          "label": "Live Entertainment",
+          "category": "Entertainment"
+        }
+      ],
+      "sources": [
+        "https://creditcards.chase.com/cash-back-credit-cards/freedom/flex",
+        "https://onemileatatime.com/reviews/credit-cards/chase/chase-freedom-flex-bonus-categories/"
       ]
     },
     {
@@ -25,16 +62,26 @@
       "quarter": 1,
       "bonusPercent": 5,
       "spendCap": 1500,
-      "activationOpens": null,
+      "activationOpens": "2026-12-01",
       "activationDeadline": null,
       "bonuses": [
-        { "label": "Grocery Stores (excluding Walmart and Target)", "category": "Groceries" },
-        { "label": "Home Improvement Stores", "category": "Home Improvement" },
-        { "label": "Department Stores", "category": "Department Stores" }
+        {
+          "label": "Grocery Stores (excluding Walmart and Target)",
+          "category": "Groceries"
+        },
+        {
+          "label": "Home Improvement Stores",
+          "category": "Home Improvement"
+        },
+        {
+          "label": "Department Stores",
+          "category": "Department Stores"
+        }
       ],
       "sources": [
         "https://awardwallet.com/news/cash-back/discover-cashback-calendar/",
-        "https://www.nerdwallet.com/credit-cards/news/discover-q1-2027-categories"
+        "https://www.nerdwallet.com/credit-cards/news/discover-q1-2027-categories",
+        "https://www.capitalone.com/about/newsroom/discover-reveals-5-percent-cash-back-categories-for-q1-2027/"
       ]
     }
   ],
