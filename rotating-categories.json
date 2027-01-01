@@ -36,26 +36,6 @@
         "https://awardwallet.com/news/cash-back/discover-cashback-calendar/",
         "https://www.nerdwallet.com/credit-cards/news/discover-q1-2027-categories"
       ]
-    },
-    {
-      "card": "Chase Freedom Flex",
-      "year": 2027,
-      "quarter": 2,
-      "bonusPercent": 5,
-      "spendCap": 1500,
-      "activationOpens": "2027-03-15",
-      "activationDeadline": null,
-      "bonuses": [
-        { "label": "Gas Stations", "category": "Gas" },
-        { "label": "Public Transit", "category": "Transit" },
-        { "label": "EV Charging", "category": "Other" },
-        { "label": "Live Entertainment", "category": "Entertainment" }
-      ],
-      "sources": [
-        "https://creditcards.chase.com/cash-back-credit-cards/freedom/flex",
-        "https://www.nerdwallet.com/credit-cards/news/chase-bonus-categories-q2-2027",
-        "https://www.doctorofcredit.com/chase-freedom-5-categories-for-q2-2027-gas-stations-ev-transit-entertainment/"
-      ]
     }
   ],
   "unresolved": []
