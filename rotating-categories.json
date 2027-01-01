@@ -12,7 +12,7 @@
       "activationDeadline": "2027-03-14",
       "bonuses": [
         { "label": "Grocery Stores (excluding Walmart and Target)", "category": "Groceries" },
-        { "label": "Top streaming services", "category": "Streaming" }
+        { "label": "Top Streaming Services", "category": "Streaming" }
       ],
       "sources": [
         "https://creditcards.chase.com/cash-back-credit-cards/freedom/flex",
