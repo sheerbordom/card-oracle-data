@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2027-01-01",
+  "quarters": [
+    {
+      "card": "Chase Freedom Flex",
+      "year": 2027,
+      "quarter": 1,
+      "bonusPercent": 5,
+      "spendCap": 1500,
+      "activationOpens": "2026-12-15",
+      "activationDeadline": "2027-03-14",
+      "bonuses": [
+        { "label": "Grocery Stores (excluding Walmart and Target)", "category": "Groceries" },
+        { "label": "Top Streaming Services", "category": "Streaming" }
+      ],
+      "sources": [
+        "https://creditcards.chase.com/cash-back-credit-cards/freedom/flex",
+        "https://www.nerdwallet.com/credit-cards/news/chase-freedom-flex-removes-foreign-transaction-fee-cell-phone-insurance"
+      ]
+    },
+    {
+      "card": "Discover it Cash Back",
+      "year": 2027,
+      "quarter": 1,
+      "bonusPercent": 5,
+      "spendCap": 1500,
+      "activationOpens": null,
+      "activationDeadline": null,
+      "bonuses": [
+        { "label": "Grocery Stores (excluding Walmart and Target)", "category": "Groceries" },
+        { "label": "Home Improvement Stores", "category": "Home Improvement" },
+        { "label": "Department Stores", "category": "Department Stores" }
+      ],
+      "sources": [
+        "https://awardwallet.com/news/cash-back/discover-cashback-calendar/",
+        "https://www.nerdwallet.com/credit-cards/news/discover-q1-2027-categories"
+      ]
+    },
+    {
+      "card": "Chase Freedom Flex",
+      "year": 2027,
+      "quarter": 2,
+      "bonusPercent": 5,
+      "spendCap": 1500,
+      "activationOpens": "2027-03-15",
+      "activationDeadline": null,
+      "bonuses": [
+        { "label": "Gas Stations", "category": "Gas" },
+        { "label": "Public Transit", "category": "Transit" },
+        { "label": "EV Charging", "category": "Other" },
+        { "label": "Live Entertainment", "category": "Entertainment" }
+      ],
+      "sources": [
+        "https://creditcards.chase.com/cash-back-credit-cards/freedom/flex",
+        "https://www.nerdwallet.com/credit-cards/news/chase-bonus-categories-q2-2027",
+        "https://www.doctorofcredit.com/chase-freedom-5-categories-for-q2-2027-gas-stations-ev-transit-entertainment/"
+      ]
+    }
+  ],
+  "unresolved": []
+}
