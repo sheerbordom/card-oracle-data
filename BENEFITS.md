@@ -6,7 +6,7 @@
 
 1. Get today's date.
 2. For each card, check every published benefit and look for announced changes, new credits and ended ones. Start with the issuer:
-   - **Capital One Venture X:** https://www.capitalone.com/credit-cards/venture-x/. The rules for each credit are in the page's footnotes, which are in the page source even if they aren't in its visible text.
+   - **Capital One Venture X:** https://www.capitalone.com/credit-cards/venture-x/. The rules for each credit, such as when it expires, are in footnotes that the visible text leaves out. Always read them too: `curl -sL -A "Mozilla/5.0" https://www.capitalone.com/credit-cards/venture-x/ | python3 scripts/footnotes.py`. If that finds nothing, say so in the report.
    - **Bilt Palladium:** https://www.bilt.com/terms/bilt-card-offer-terms (PDF, the section "Credits For Palladium Cardholders"), https://www.bilt.com/terms/bilt-cash (PDF) and https://newsroom.biltrewards.com. Bilt's card page has been out of date before, so the terms win over it. Download the PDFs and extract their text.
 3. Then search for recent news about each card on Doctor of Credit, One Mile at a Time, The Points Guy, NerdWallet or similar.
 4. Confirm each change on the **issuer's own site and a different website**. Both must be about the consumer card, not a business version.
