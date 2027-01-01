@@ -1,5 +1,7 @@
 # Updating the rotating categories
 
+This file is about `rotating-categories.json`. For `card-benefits.json`, follow `BENEFITS.md` instead. Change only the file you were asked to update.
+
 `rotating-categories.json` lists the quarterly 5% categories for the Chase Freedom Flex and Discover it Cash Back cards. An iPhone app reads it, so a wrong entry means someone uses the wrong card. Publishing nothing is better than publishing a guess.
 
 ## Steps

@@ -20,30 +20,50 @@ jobs:
       - uses: actions/checkout@v4
       - run: python3 -m unittest discover -s tests
       - run: python3 scripts/validate.py rotating-categories.json
+      - run: python3 scripts/validate_benefits.py card-benefits.json
 
   publish:
     if: startsWith(github.ref, 'refs/heads/claude/')
     runs-on: ubuntu-latest
     steps:
-      # Use the validator from main, so a proposal can't loosen its own checks.
+      # Use the validators from main, so a proposal can't loosen its own checks.
       - uses: actions/checkout@v4
         with:
           ref: main
+          fetch-depth: 0
       - name: Validate the proposed data and publish it
         env:
           BRANCH: ${{ github.ref_name }}
         run: |
-          git fetch --depth=1 origin "$BRANCH"
-          # Only the data file is ever taken from the branch.
-          git show FETCH_HEAD:rotating-categories.json > "$RUNNER_TEMP/candidate.json"
-          python3 scripts/validate.py "$RUNNER_TEMP/candidate.json" --against rotating-categories.json
-          cp "$RUNNER_TEMP/candidate.json" rotating-categories.json
-          if git diff --quiet; then
+          git fetch origin "$BRANCH"
+          PROPOSAL=$(git rev-parse FETCH_HEAD)
+          CHANGED=$(git diff --name-only "main...$PROPOSAL")
+
+          # Only these two files are ever taken from the branch, and only if it changed them.
+          # Each has its own updates, so an old branch can't undo the other one's.
+          propose() {
+            if ! grep -qx "$1" <<< "$CHANGED"; then return 0; fi
+            git show "$PROPOSAL:$1" > "$RUNNER_TEMP/candidate.json"
+            python3 "$2" "$RUNNER_TEMP/candidate.json" --against "$1"
+            cp "$RUNNER_TEMP/candidate.json" "$1"
+            git add "$1"
+          }
+          propose rotating-categories.json scripts/validate.py
+          propose card-benefits.json scripts/validate_benefits.py
+
+          if git diff --cached --quiet; then
             echo "No change to publish"
           else
+            case $(git diff --cached --name-only) in
+              rotating-categories.json) MESSAGE="Update rotating categories" ;;
+              card-benefits.json) MESSAGE="Update card benefits" ;;
+              *) MESSAGE="Update rotating categories and card benefits" ;;
+            esac
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git commit -am "Update rotating categories"
+            git commit -m "$MESSAGE"
+            # The other file may have been published in the meantime
+            git pull --rebase origin main
             git push origin main
           fi
           git push origin --delete "$BRANCH"

@@ -1,9 +1,12 @@
 # Card Oracle data
 
-Quarterly 5% categories for credit cards with rotating bonuses, as a small JSON file: [`rotating-categories.json`](rotating-categories.json).
+Published credit card terms, as two small JSON files that the Card Oracle app downloads.
 
-It covers the Chase Freedom Flex and Discover it Cash Back. Each entry lists the sources it was checked against. Entries whose sources disagree go in `unresolved` instead of being published.
+- [`rotating-categories.json`](rotating-categories.json): quarterly 5% categories of the Chase Freedom Flex and Discover it Cash Back. Both cards require activation.
+- [`card-benefits.json`](card-benefits.json): credits and yearly rewards of the Capital One Venture X and Bilt Palladium, with the dates their terms change.
 
-A scheduled job proposes updates around each quarter, and a GitHub Action validates them before they are published. Check your issuer's site before relying on this, and remember that both cards require activation.
+Each entry lists the sources it was checked against. Anything the sources disagree about goes in `unresolved` instead of being published.
 
-Not affiliated with Chase or Discover.
+Scheduled jobs propose updates, and a GitHub Action validates them before they are published. The files hold only what issuers publish, nothing about any cardholder. Check your issuer's site before relying on them.
+
+Not affiliated with Chase, Discover, Capital One or Bilt.

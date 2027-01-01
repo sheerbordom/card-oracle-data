@@ -1,0 +1,211 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2027-01-01",
+  "cards": [
+    {
+      "card": "Capital One Venture X",
+      "annualFee": 395,
+      "yearStartHelp": "The day your account was opened.",
+      "choice": null
+    },
+    {
+      "card": "Bilt Palladium",
+      "annualFee": 495,
+      "yearStartHelp": "Bilt counts from the first day of your first billing cycle after opening the card, not from the day you opened it. Check your anniversary in the Bilt app.",
+      "choice": {
+        "id": "bilt-palladium-2027",
+        "title": "Your 2027 benefits",
+        "detail": "Bilt moves you to new benefits on your card anniversary. If you earn 4% Bilt Cash, you can opt out before then under Card Settings in the Bilt app. You can still switch later, but you can't switch back.",
+        "takesEffect": "2027-01-01",
+        "defaultOption": "new",
+        "options": [
+          {
+            "id": "new",
+            "name": "New benefits",
+            "detail": "$600 in Bilt Cash on each card anniversary. The hotel credit ends, and any unused part expires. You stop earning 4% Bilt Cash."
+          },
+          {
+            "id": "legacy",
+            "name": "Opted out",
+            "detail": "Keep 4% Bilt Cash, a $200 hotel credit twice a year, and $200 in Bilt Cash on each card anniversary."
+          }
+        ]
+      }
+    }
+  ],
+  "benefits": [
+    {
+      "id": "venture-x-travel-credit",
+      "card": "Capital One Venture X",
+      "name": "Travel credit",
+      "unit": "USD",
+      "unitValue": 1,
+      "categories": ["Hotels", "Flights"],
+      "url": "https://travel.capitalone.com",
+      "terms": [
+        {
+          "amount": 300,
+          "resets": "anniversary",
+          "expires": "atReset",
+          "fromSecondYear": false,
+          "starts": null,
+          "startsOnAnniversary": false,
+          "ends": null,
+          "endsOnAnniversary": false,
+          "option": null,
+          "condition": "Through Capital One Travel, on one or more bookings"
+        }
+      ],
+      "sources": [
+        "https://www.capitalone.com/credit-cards/venture-x/",
+        "https://maxworth.app/reviews/capital-one-venture-x-review-2026/"
+      ]
+    },
+    {
+      "id": "venture-x-anniversary-miles",
+      "card": "Capital One Venture X",
+      "name": "Anniversary miles",
+      "unit": "miles",
+      "unitValue": 0.01,
+      "categories": [],
+      "url": null,
+      "terms": [
+        {
+          "amount": 10000,
+          "resets": "anniversary",
+          "expires": "never",
+          "fromSecondYear": true,
+          "starts": null,
+          "startsOnAnniversary": false,
+          "ends": null,
+          "endsOnAnniversary": false,
+          "option": null,
+          "condition": "Added automatically after each card anniversary"
+        }
+      ],
+      "sources": [
+        "https://www.capitalone.com/credit-cards/venture-x/",
+        "https://maxworth.app/reviews/capital-one-venture-x-review-2026/"
+      ]
+    },
+    {
+      "id": "venture-x-global-entry",
+      "card": "Capital One Venture X",
+      "name": "Global Entry or TSA PreCheck",
+      "unit": "USD",
+      "unitValue": 1,
+      "categories": [],
+      "url": null,
+      "terms": [
+        {
+          "amount": 120,
+          "resets": "4YearsAfterUse",
+          "expires": "never",
+          "fromSecondYear": false,
+          "starts": null,
+          "startsOnAnniversary": false,
+          "ends": null,
+          "endsOnAnniversary": false,
+          "option": null,
+          "condition": "Covers one application fee paid with this card, every four years"
+        }
+      ],
+      "sources": [
+        "https://www.capitalone.com/credit-cards/venture-x/",
+        "https://maxworth.app/reviews/capital-one-venture-x-review-2026/"
+      ]
+    },
+    {
+      "id": "bilt-palladium-hotel-credit",
+      "card": "Bilt Palladium",
+      "name": "Hotel credit",
+      "unit": "USD",
+      "unitValue": 1,
+      "categories": ["Hotels"],
+      "url": "https://www.bilt.com/travel",
+      "terms": [
+        {
+          "amount": 200,
+          "resets": "halfYearly",
+          "expires": "atReset",
+          "fromSecondYear": false,
+          "starts": null,
+          "startsOnAnniversary": false,
+          "ends": "2027-01-01",
+          "endsOnAnniversary": true,
+          "option": "new",
+          "condition": "Through Bilt Travel, 2 nights or more. Counts on the day you book"
+        },
+        {
+          "amount": 200,
+          "resets": "halfYearly",
+          "expires": "atReset",
+          "fromSecondYear": false,
+          "starts": null,
+          "startsOnAnniversary": false,
+          "ends": null,
+          "endsOnAnniversary": false,
+          "option": "legacy",
+          "condition": "Through Bilt Travel, 2 nights or more. Counts on the day you book"
+        }
+      ],
+      "sources": [
+        "https://www.bilt.com/terms/bilt-card-offer-terms",
+        "https://www.uscreditcardguide.com/changes-to-bilt-credit-card-benefits-for-2027/"
+      ]
+    },
+    {
+      "id": "bilt-palladium-bilt-cash",
+      "card": "Bilt Palladium",
+      "name": "Bilt Cash",
+      "unit": "USD",
+      "unitValue": 1,
+      "categories": [],
+      "url": null,
+      "terms": [
+        {
+          "amount": 200,
+          "resets": "anniversary",
+          "expires": "after12Months",
+          "fromSecondYear": false,
+          "starts": null,
+          "startsOnAnniversary": false,
+          "ends": "2027-01-01",
+          "endsOnAnniversary": true,
+          "option": "new",
+          "condition": "The yearly deposit only. Redeem it in the Bilt app"
+        },
+        {
+          "amount": 600,
+          "resets": "anniversary",
+          "expires": "after12Months",
+          "fromSecondYear": false,
+          "starts": "2027-01-01",
+          "startsOnAnniversary": true,
+          "ends": null,
+          "endsOnAnniversary": false,
+          "option": "new",
+          "condition": "The yearly deposit only. Redeem it in the Bilt app. Up to $200 per hotel booking, twice a year"
+        },
+        {
+          "amount": 200,
+          "resets": "anniversary",
+          "expires": "after12Months",
+          "fromSecondYear": false,
+          "starts": null,
+          "startsOnAnniversary": false,
+          "ends": null,
+          "endsOnAnniversary": false,
+          "option": "legacy",
+          "condition": "The yearly deposit only. Redeem it in the Bilt app"
+        }
+      ],
+      "sources": [
+        "https://www.bilt.com/terms/bilt-card-offer-terms",
+        "https://www.bilt.com/terms/bilt-cash",
+        "https://www.uscreditcardguide.com/changes-to-bilt-credit-card-benefits-for-2027/"
+      ]
+    }
+  ],
+  "unresolved": []
+}
